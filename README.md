@@ -1,25 +1,37 @@
 # TechStock
 
-### 🚧 Status do Projeto: Em desenvolvimento
+Desktop inventory project for technology equipment, built with Java Swing and Maven. The repository is still in development.
 
----
+## Current structure
 
-## 🎯 Objetivo do Software
-O TechStock é um sistema desktop desenvolvido como Projeto Integrador para o gerenciamento e controle eficiente de estoque de equipamentos de tecnologia, otimizando o fluxo de entrada e saída de mercadorias e garantindo a persistência segura dos dados locais.
+The code currently includes a login screen, a main menu, user data access, and model classes for products, customers, and sales. Product inventory workflows and database-backed stock operations are still planned; the checklist below distinguishes planned work from implemented code.
 
-## 🛠️ Tecnologias Aplicadas
-As seguintes tecnologias abordadas ao longo do curso foram utilizadas no desenvolvimento:
-* **Java SE** (Java Development Kit)
-* **Java Swing / JavaFX** (Para a interface gráfica de usuário - GUI)
-* **JDBC** (Java Database Connectivity)
-* **MySQL / SQLite** (Sistema de Gerenciamento de Banco de Dados)
-* **Git & GitHub** (Configuração e versionamento de software)
+## Tech stack
 
-## 💡 Funcionalidades do Sistema (Requisitos)
-* [ ] **Cadastro de Itens:** Interface para inserção e validação de novos produtos e equipamentos no estoque.
-* [ ] **Consulta e Busca:** Tela de filtragem para listagem detalhada das mercadorias armazenadas.
-* [ ] **Atualização e Baixa:** Funções para editar informações de produtos ou dar baixa em itens retirados.
-* [ ] **Persistência de Dados:** Integração completa com banco de dados relacional via comandos SQL.
+- Java 21
+- Java Swing
+- Maven
+- MySQL Connector/J 9.0.0
 
-## 👥 Time de Desenvolvedores
-* **Desenvolvedor:** Angelo
+## Planned features
+
+- [ ] Register and validate inventory items
+- [ ] Search and list stored products
+- [ ] Edit products and record stock removals
+- [ ] Complete and verify relational database persistence
+
+## Run locally
+
+Requirements: JDK 21 and Maven.
+
+```bash
+git clone https://github.com/Angelo469/Techshop.git
+cd Techshop
+mvn compile
+```
+
+The application entry point is `org.example.Main`. Database-backed screens may require a local MySQL setup; configure connection details in the project's connection class before running them.
+
+## Author
+
+Angelo
